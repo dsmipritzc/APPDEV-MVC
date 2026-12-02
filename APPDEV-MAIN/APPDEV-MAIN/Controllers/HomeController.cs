@@ -16,6 +16,17 @@ namespace APPDEV_MAIN.Controllers
             return View();
         }
 
+        public IActionResult Member1()
+        {
+            Member1 member = new Member1();
+
+            member.ID = "1218";
+            member.FirstName = "John Kylle";
+            member.LastName = "Colcol";
+            member.Specialty = "Automation, AI, and ML";
+
+
+            
         public IActionResult Member2()
         {
             Member2Information member = new Member2Information();
